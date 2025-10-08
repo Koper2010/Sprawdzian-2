@@ -11,7 +11,7 @@ public class Info {
         System.out.println("Jak dojeżdżasz do szkoły?");
         Scanner scanner = new Scanner(System.in);
         String transport = scanner.nextLine();
-        System.out.println("dojeżdzasz za pomocą" + transport);
+        System.out.println("dojeżdzam za pomocą" + transport);
 
     }
 }
